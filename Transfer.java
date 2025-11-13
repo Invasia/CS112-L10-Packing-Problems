@@ -29,6 +29,10 @@ public class Transfer {
   *
   */
 
+  ArrayList<Food> foodList = new ArrayList<Food>(10);
+  ArrayList<Parts> partsList = new ArrayList<Parts>(10);
+  ArrayList<Supplies> suppliesList = new ArrayList<Supplies>(10);
+
   public Transfer() {
 
     /*  
@@ -41,6 +45,17 @@ public class Transfer {
     *   java.util.Arrays and use the Arrays.asList() method
     */
 
+    for (int i = 0; i < foodArray.length; i++) {
+      foodList.add(foodArray[i]);
+    }
+
+    for (int i = 0; i < partsArray.length; i++) {
+      partsList.add(partsArray[i]);
+    }
+
+    for (int i = 0; i < suppliesArray.length; i++) {
+      suppliesList.add(suppliesArray[i]);
+    }
   }
 
 
@@ -241,9 +256,7 @@ public class Transfer {
   public void printLists() {
 
     
-    // Erase the below print message once ArrayLists have been made
-    System.out.println("\nLists do not exist yet to print!!");
-    /* Once you have created your three lists in Step 1, erase this comment
+    
     
 
 
@@ -287,7 +300,5 @@ public class Transfer {
       }
     }
 
-
-    Once you have created your lists, erase this comment */
   }
 }
