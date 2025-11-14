@@ -44,6 +44,18 @@ public class Inventory<T extends Supplies> {
 	*      index. If no match is found, return -1. 
 	*/
 
+	public int searchByName(List<T> inputList, String name) {
+		name = name.trim(); //helps get rid of any white space
+
+		for (T element : inputList) {
+			if (element.getName().equalsIgnoreCase(name)) { //here we're checking is the name of the element the same as the search parameter we provided
+				return inputList.indexOf(element);
+			}
+		}
+		System.out.println("Sorry, could not find that item!");
+		return -1;
+	}
+
 
 	/*     STEP 7:
 	* 
