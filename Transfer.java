@@ -182,7 +182,10 @@ public class Transfer {
       /* This is where you will use our generic method searchByName()
       *  and List method remove() for our foodList
       */ 
-      System.out.println("Remove items for foodList not implemented yet."); 
+      //System.out.println("Remove items for foodList not implemented yet."); 
+      int indexOfItem = foodInventory.searchByName(foodList, name);
+      System.out.println("Removing " + name + " at index " + indexOfItem);
+      foodList.remove(indexOfItem);
 
 
     } else if(listNumber == 2) { // Parts
