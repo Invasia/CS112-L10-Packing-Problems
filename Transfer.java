@@ -102,6 +102,9 @@ public class Transfer {
       *  Print to make sure it was successful
       */
 
+      foodList.add(newFoodItem);
+      System.out.println("Food item " + newFoodItem + " added to list!");
+
     } else if(listNumber == 2) { // Add to Parts list
 
       System.out.print("Part name: ");
@@ -117,6 +120,10 @@ public class Transfer {
       *  Print to make sure it was successful
       */
 
+      partsList.add(newPartsItem);
+      System.out.println("Part item " + newPartsItem + " added to list!");
+
+
     } else { // Add to Supplies list
 
       System.out.print("Supplies name: ");
@@ -129,6 +136,10 @@ public class Transfer {
       /* Use the newSuppliesItem here and enter it into our suppliesList.
       *  Print to make sure it was successful
       */
+
+      suppliesList.add(newSuppliesItem);
+      System.out.println("Supply item " + newSuppliesItem + " added to list!");
+
 
     }
   }
