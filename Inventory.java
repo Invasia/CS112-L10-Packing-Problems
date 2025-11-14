@@ -1,4 +1,5 @@
-public class Inventory {
+import java.util.List;
+public class Inventory<T extends Supplies> {
 
 	/*     STEP 3 
 	*        
@@ -9,6 +10,28 @@ public class Inventory {
 	*      Go to Transfer.java for STEP 4
 	*/
 
+	//Generic instance variable
+	private T t; //our generic type is T
+
+	//Default constructor
+	public Inventory() {
+
+	}
+
+	//Generic constructor
+	public Inventory(T t) {
+		this.t = t;
+	}
+
+	//Get / Set
+	public T getObj() {
+		return this.t;
+	}
+
+	public void setObj(T t) {
+		this.t = t;
+	}
+	
 	/*     STEP 5
 	*
 	*      Create a method called searchByName() that takes two parameters:
