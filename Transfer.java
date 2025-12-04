@@ -193,7 +193,10 @@ public class Transfer {
       /* This is where you will use our generic method searchByName()
       *  and List method remove() for our partsList
       */  
-      System.out.println("Remove items for partsList not implemented yet."); 
+      //System.out.println("Remove items for partsList not implemented yet.");
+      int indexOfItem = partsInventory.searchByName(partsList, name);
+      System.out.println("Removing " + name + " at index " + indexOfItem);
+      partsList.remove(indexOfItem); 
 
 
     } else if(listNumber == 3) { // Supplies
@@ -201,8 +204,10 @@ public class Transfer {
       /* This is where you will use our generic method searchByName()
       *  and List method remove() for our suppliesList
       */
-      System.out.println("Remove items for suppliesList not implemented yet.");
-
+      //System.out.println("Remove items for suppliesList not implemented yet.");
+      int indexOfItem = suppliesInventory.searchByName(suppliesList, name);
+      System.out.println("Removing " + name + " at index " + indexOfItem);
+      suppliesList.remove(indexOfItem);
     }
   }
 
@@ -246,7 +251,8 @@ public class Transfer {
       /* This is where you will use our generic method checkQty()
       *  for our partsList.
       */
-      System.out.println("Edit Quantity for partsList not implemented yet.");
+      //System.out.println("Edit Quantity for partsList not implemented yet.");
+      Parts partsTemp = partsInventory.checkQty(partsList, name, desiredQty);
 
 
     } else if(listNumber == 3) { // Supplies
@@ -254,7 +260,8 @@ public class Transfer {
       /* This is where you will use our generic method checkQty()
       *  for our suppliesList.
       */
-      System.out.println("Edit Quantity for suppliesList not implemented yet.");
+      //System.out.println("Edit Quantity for suppliesList not implemented yet.");
+      Supplies suppliesTemp = suppliesInventory.checkQty(suppliesList, name, desiredQty);
 
     }
   }
